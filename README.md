@@ -1,12 +1,16 @@
-# Site public de Redresse (GitHub Pages)
+# sfranzz.github.io
 
-Contenu à publier dans le dépôt **public** `sfranzz/sfranzz.github.io` (le site « utilisateur » de GitHub) :
-copier le dossier `redresse/` à la racine de ce dépôt.
+Pages publiques des applications de Samuel Franz, publiées avec GitHub Pages sur
+**https://sfranzz.github.io**.
 
-- `redresse/confidentialite.html` → https://sfranzz.github.io/redresse/confidentialite.html (Play Console)
-- `redresse/privacy.html` → https://sfranzz.github.io/redresse/privacy.html
-- `redresse/icon.png` : l'icône (copie de `icons/icon-192.png`)
+| Application | Pages |
+|---|---|
+| **Redresse** : redresse et recadre les photos de tirages papier, sur l'appareil | [Politique de confidentialité](https://sfranzz.github.io/redresse/confidentialite.html) · [Privacy policy](https://sfranzz.github.io/redresse/privacy.html) |
 
-L'app ouvre l'une ou l'autre selon sa langue (Réglages > À propos > Politique de confidentialité).
-Généré par Claude à partir de ce que fait réellement l'app (décembre 2026) : à relire si l'app change
-(nouvelle autorisation, nouvelle donnée envoyée).
+Chaque application a son dossier (`redresse/`, …) avec ses propres pages. Contact :
+samuel.franz.dev@gmail.com.
+
+---
+
+Public pages of Samuel Franz's apps, served by GitHub Pages at **https://sfranzz.github.io**.
+Each app has its own folder with its own pages (privacy policy in French and English).
