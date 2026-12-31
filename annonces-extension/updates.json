@@ -1,0 +1,13 @@
+{
+  "addons": {
+    "annonces@sfranzz": {
+      "updates": [
+        {
+          "version": "0.3.1",
+          "update_link": "https://sfranzz.github.io/annonces-extension/annonces-0.3.1.xpi",
+          "update_hash": "sha256:de827cf8c3d5ad0b3590c9f039d2d03692f0e958c94ec83432b2f74033ab41df"
+        }
+      ]
+    }
+  }
+}
