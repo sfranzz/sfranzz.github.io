@@ -3,9 +3,9 @@
     "annonces@sfranzz": {
       "updates": [
         {
-          "version": "0.3.2",
-          "update_link": "https://sfranzz.github.io/annonces-extension/annonces-0.3.2.xpi",
-          "update_hash": "sha256:75733c9590651bab32df20e3a96e4aecda17b05892fc87e93edf72cff576d824"
+          "version": "0.4.0",
+          "update_link": "https://sfranzz.github.io/annonces-extension/annonces-0.4.0.xpi",
+          "update_hash": "sha256:c2211d5d456d902035677d20bc91e7eab3780b59ebc7fbe6a9c2dda8125697e6"
         }
       ]
     }
